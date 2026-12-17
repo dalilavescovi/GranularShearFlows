@@ -4,7 +4,7 @@ Details of the problem can be found at: https://on-dem.atlassian.net/wiki/spaces
 
 Initial geometrical configuration:  
 find it into folder: InitialGeometricalConfiguration
-the file GranularShearFlow.restart sets the geometrical info of the simulation: position and radius of each particle.  
+the file GranularShearFlow.data sets the geometrical info of the simulation: position and radius of each particle.  
 The total number of particles is 3480.  
 Particles from id 1 to id 480 are those glued at the walls.
 
